@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Oviya Balamurugan — AI / ML Engineer</title>
+<meta name="description" content="Oviya Balamurugan — AI/ML Engineer. Agentic LLM systems, RAG pipelines, and scalable ML platforms. AWS Certified Solutions Architect. Open to work — available immediately." />
+<meta property="og:title" content="Oviya Balamurugan — AI / ML Engineer" />
+<meta property="og:description" content="AI/ML Engineer building agentic LLM systems and RAG pipelines. AWS Certified. Open to work immediately." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#070912; --bg2:#0c1020; --card:#11152a; --card2:#161b36;
+    --line:rgba(255,255,255,.08); --txt:#e8eaf2; --muted:#9aa3c0; --faint:#6c769b;
+    --a1:#7c5cff; --a2:#22d3ee; --a3:#ff6ec7; --grad:linear-gradient(135deg,#7c5cff 0%,#22d3ee 100%);
+    --ok:#34d399;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--txt);
+    line-height:1.6;overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-2;
+    background:
+      radial-gradient(900px 600px at 12% -5%,rgba(124,92,255,.20),transparent 60%),
+      radial-gradient(800px 600px at 100% 0%,rgba(34,211,238,.14),transparent 55%),
+      radial-gradient(700px 700px at 50% 120%,rgba(255,110,199,.10),transparent 60%),
+      var(--bg);
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .mono{font-family:'JetBrains Mono',monospace}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+    background:rgba(7,9,18,.72);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:1.05rem;letter-spacing:.3px}
+  .logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{color:var(--muted);font-size:.92rem;font-weight:500;transition:color .2s}
+  .nav-links a:hover{color:var(--txt)}
+  .nav-cta{padding:9px 18px;border-radius:999px;background:var(--grad);color:#0a0a12!important;font-weight:700}
+  @media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
+
+  /* HERO */
+  header{padding:84px 0 56px}
+  .status{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;
+    background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.35);
+    color:var(--ok);font-size:.85rem;font-weight:600;margin-bottom:26px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(52,211,153,.6);
+    animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.5)}70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+  h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:800;line-height:1.05;letter-spacing:-1.5px;margin-bottom:18px}
+  h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);font-weight:500;margin-bottom:22px}
+  .lead{font-size:1.06rem;color:var(--muted);max-width:680px;margin-bottom:32px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:12px;
+    font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s}
+  .btn-p{background:var(--grad);color:#0a0a12;box-shadow:0 10px 30px -10px rgba(124,92,255,.6)}
+  .btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(124,92,255,.7)}
+  .btn-g{border:1px solid var(--line);background:var(--card);color:var(--txt)}
+  .btn-g:hover{border-color:var(--a2);transform:translateY(-2px)}
+  .meta-row{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;color:var(--faint);font-size:.9rem}
+  .meta-row a{color:var(--faint);transition:color .2s}
+  .meta-row a:hover{color:var(--a2)}
+
+  /* SECTION */
+  section{padding:64px 0;scroll-margin-top:80px}
+  .s-head{display:flex;align-items:center;gap:14px;margin-bottom:36px}
+  .s-num{font-family:'JetBrains Mono',monospace;color:var(--a1);font-size:.95rem;font-weight:500}
+  .s-title{font-size:clamp(1.5rem,3.5vw,2rem);font-weight:700;letter-spacing:-.5px}
+  .s-line{flex:1;height:1px;background:var(--line)}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px;text-align:center}
+  .stat .n{font-size:1.9rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .l{color:var(--muted);font-size:.82rem;margin-top:4px}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* PROJECTS */
+  .proj-grid{display:grid;gap:22px}
+  .proj{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
+    border-radius:18px;padding:28px;position:relative;overflow:hidden;transition:border-color .25s,transform .25s}
+  .proj:hover{border-color:rgba(124,92,255,.5);transform:translateY(-3px)}
+  .proj::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);opacity:0;transition:opacity .25s}
+  .proj:hover::before{opacity:1}
+  .proj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+  .proj h3{font-size:1.25rem;font-weight:700;margin-bottom:6px}
+  .badge-pill{font-size:.72rem;font-weight:600;padding:5px 11px;border-radius:999px;white-space:nowrap;
+    background:rgba(124,92,255,.14);color:#b9a8ff;border:1px solid rgba(124,92,255,.3)}
+  .badge-pill.cap{background:rgba(34,211,238,.12);color:#8be8f5;border-color:rgba(34,211,238,.3)}
+  .badge-pill.pub{background:rgba(255,110,199,.12);color:#ffa8df;border-color:rgba(255,110,199,.3)}
+  .proj p{color:var(--muted);font-size:.95rem;margin:12px 0 16px}
+  .bullets{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+  .bullets li{position:relative;padding-left:22px;color:var(--muted);font-size:.92rem}
+  .bullets li::before{content:"▹";position:absolute;left:0;color:var(--a2)}
+  .tags{display:flex;flex-wrap:wrap;gap:7px}
+  .tag{font-family:'JetBrains Mono',monospace;font-size:.74rem;padding:4px 10px;border-radius:7px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--faint)}
+
+  /* EXPERIENCE */
+  .exp{position:relative;padding-left:30px;border-left:2px solid var(--line)}
+  .exp-item{position:relative;padding-bottom:34px}
+  .exp-item:last-child{padding-bottom:0}
+  .exp-item::before{content:"";position:absolute;left:-37px;top:4px;width:14px;height:14px;border-radius:50%;
+    background:var(--bg);border:3px solid var(--a1)}
+  .exp-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
+  .exp-role{font-size:1.1rem;font-weight:700}
+  .exp-co{color:var(--a2);font-weight:600;font-size:.95rem}
+  .exp-date{font-family:'JetBrains Mono',monospace;color:var(--faint);font-size:.82rem}
+  .exp ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:7px}
+  .exp ul li{position:relative;padding-left:20px;color:var(--muted);font-size:.92rem}
+  .exp ul li::before{content:"▹";position:absolute;left:0;color:var(--a1)}
+
+  /* SKILLS */
+  .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:680px){.skills{grid-template-columns:1fr}}
+  .skill-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .skill-card h4{font-size:.9rem;color:var(--a1);font-weight:600;margin-bottom:12px;text-transform:uppercase;letter-spacing:.5px}
+  .skill-tags{display:flex;flex-wrap:wrap;gap:7px}
+  .skill-tags span{font-size:.78rem;padding:5px 11px;border-radius:8px;background:rgba(255,255,255,.04);
+    border:1px solid var(--line);color:var(--muted)}
+
+  /* CERTS */
+  .cert-wrap{display:grid;grid-template-columns:240px 1fr;gap:30px;align-items:center;
+    background:linear-gradient(135deg,rgba(124,92,255,.08),rgba(34,211,238,.05));
+    border:1px solid var(--line);border-radius:20px;padding:32px}
+  @media(max-width:680px){.cert-wrap{grid-template-columns:1fr;text-align:center}}
+  .cert-badge{text-align:center}
+  .cert-badge img{width:190px;height:190px;object-fit:contain;filter:drop-shadow(0 12px 30px rgba(124,92,255,.4))}
+  .cert-badge a{display:inline-block;margin-top:10px;font-size:.82rem;color:var(--a2);font-weight:600}
+  .cert-list h3{font-size:1.3rem;margin-bottom:14px}
+  .cert-list .item{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+  .cert-list .item:last-child{border-bottom:none}
+  .cert-list .item b{color:var(--txt);font-weight:600}
+  .chk{color:var(--ok);font-weight:800;flex-shrink:0}
+
+  /* EDU */
+  .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:680px){.edu-grid{grid-template-columns:1fr}}
+  .edu-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .edu-card .deg{font-size:1.08rem;font-weight:700;margin-bottom:4px}
+  .edu-card .uni{color:var(--a2);font-weight:600;font-size:.92rem}
+  .edu-card .yr{font-family:'JetBrains Mono',monospace;color:var(--faint);font-size:.82rem;margin:6px 0 10px}
+  .edu-card p{color:var(--muted);font-size:.9rem}
+
+  /* CONTACT */
+  .contact{text-align:center;background:linear-gradient(135deg,var(--card),var(--bg2));
+    border:1px solid var(--line);border-radius:24px;padding:56px 28px}
+  .contact h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-1px;margin-bottom:14px}
+  .contact h2 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 30px;font-size:1.05rem}
+  .contact .cta-row{justify-content:center}
+
+  footer{padding:40px 0 60px;text-align:center;color:var(--faint);font-size:.85rem;border-top:1px solid var(--line);margin-top:30px}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <div class="logo">Oviya<span>.</span>B</div>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Certifications</a>
+      <a class="nav-cta" href="#contact">Hire me</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="status reveal"><span class="dot"></span> Open to work · Available immediately · MS completed Jun 2026</div>
+    <h1 class="reveal">Oviya Balamurugan<br><span class="grad">AI / ML Engineer</span></h1>
+    <p class="role reveal">Agentic LLM systems · Semantic RAG pipelines · Scalable ML &amp; data platforms</p>
+    <p class="lead reveal">I build production generative-AI systems — multi-agent orchestration with LangGraph, vector search with pgvector &amp; ChromaDB, and structured-output pipelines — backed by strong classical ML foundations and cloud-native engineering. AWS Certified Solutions Architect. Master of Computer Science (Data Science &amp; AI), University of Sydney.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-p" href="#contact">Get in touch →</a>
+      <a class="btn btn-g" href="Oviya_Balamurugan_Resume.pdf" download>⬇ Download résumé</a>
+    </div>
+    <div class="meta-row reveal">
+      <a href="mailto:oviya06balamurugan@gmail.com">✉ oviya06balamurugan@gmail.com</a>
+      <a href="https://github.com/Oviyabalamurugan" target="_blank" rel="noopener">↗ github.com/Oviyabalamurugan</a>
+      <a href="https://linkedin.com/in/oviya-balamurugan" target="_blank" rel="noopener">↗ linkedin.com/in/oviya-balamurugan</a>
+      <span>📍 Sydney, Australia</span>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><div class="n">3</div><div class="l">Cloud / Data certifications</div></div>
+      <div class="stat reveal"><div class="n">2+ yrs</div><div class="l">Industry experience</div></div>
+      <div class="stat reveal"><div class="n">6</div><div class="l">AI/ML &amp; data projects</div></div>
+      <div class="stat reveal"><div class="n">1</div><div class="l">IEEE publication</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="s-head"><span class="s-num">01</span><span class="s-title">AI / ML Projects</span><span class="s-line"></span></div>
+    <div class="proj-grid">
+
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>HireSync — Multi-Agent AI Job-Matching Platform</h3></div>
+          <span class="badge-pill">Featured · Agentic AI</span>
+        </div>
+        <p>A production multi-agent platform that scrapes, matches, scores and ranks jobs against a candidate using coordinated ReAct agents.</p>
+        <ul class="bullets">
+          <li>Orchestrated 6 specialist ReAct agents (scraper, matcher, memory, scorer, ranker, advisor) via a PlannerState machine with conditional routing and threshold-triggered re-ranking.</li>
+          <li>Enforced Pydantic-validated message schemas; combined pgvector semantic search (384-dim embeddings) with a 10-point LLM heuristic reranking stage.</li>
+          <li>Built a fault-tolerant LLM client with Groq→Ollama auto-failover and async mid-loop state snapshots to prevent data loss.</li>
+          <li>Deployed a Dockerised stack with Kubernetes, Prometheus/Grafana monitoring, GitHub Actions E2E CI/CD, and GDPR-compliant auth.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">pgvector</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Redis</span><span class="tag">Groq</span><span class="tag">Ollama</span><span class="tag">Playwright</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>Semantic-Enriched RAG Framework</h3></div>
+          <span class="badge-pill cap">USYD Capstone</span>
+        </div>
+        <p>A reproducible, auditable RAG benchmarking framework studying where semantic enrichment helps — or hurts — retrieval quality.</p>
+        <ul class="bullets">
+          <li>Designed a 5-configuration semantic-injection ablation study (index / retrieval / prompt / full / baseline) measured with Precision@k, Recall@k, MRR and Hit@k across stability trials.</li>
+          <li>Built a hybrid NER pipeline (GLiNER + GLiREL + Gemini 2.5 Flash) with Redis canonicalisation and JSON-safe structured outputs in .ttl, .jsonld and .cypher.</li>
+          <li>Implemented the end-to-end pipeline: PDF → Markdown → hybrid chunking (BM25/semantic) → NER enrichment → ChromaDB embeddings → multi-LLM synthesis, with a React knowledge-graph frontend.</li>
+          <li>Created an evaluation framework with a supervised query dataset and error taxonomy across factual, reasoning, comparative and cross-document queries.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">GLiNER</span><span class="tag">GLiREL</span><span class="tag">Gemini 2.5</span><span class="tag">ChromaDB</span><span class="tag">NetworkX</span><span class="tag">Redis</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">NVIDIA NIM</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>Deep Learning Image Classification (CIFAR-10)</h3></div>
+          <span class="badge-pill">Classical &amp; Deep ML</span>
+        </div>
+        <p>An end-to-end image-classification pipeline benchmarking classical and deep models across 60,000 images.</p>
+        <ul class="bullets">
+          <li>Benchmarked Logistic Regression, MLP with PCA, and a VGG-style CNN with BatchNorm, Dropout and L2 regularization.</li>
+          <li>Engineered per-channel normalization to prevent data leakage; applied data augmentation to improve generalization.</li>
+          <li>Ran structured hyperparameter screening across depth, filter sizes, learning rates and regularization, with early stopping and ReduceLROnPlateau.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">CNN (VGG)</span><span class="tag">MLP</span><span class="tag">PCA</span><span class="tag">scikit-learn</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>Health &amp; Environment Monitoring System</h3></div>
+          <span class="badge-pill pub">IEEE ICCNT Publication</span>
+        </div>
+        <p>A CNN-based biometric authentication and health-monitoring system, published at the IEEE ICCNT Conference.</p>
+        <ul class="bullets">
+          <li>Developed a CNN biometric authentication system achieving 94% classification accuracy with real-time face-mask detection and vital-sign monitoring.</li>
+          <li>Integrated an Android app with Firebase for real-time inference; published at IEEE ICCNT.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">CNN</span><span class="tag">Android</span><span class="tag">Firebase</span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="s-head" style="margin-top:54px"><span class="s-num">02</span><span class="s-title">Data Engineering &amp; Cloud</span><span class="s-line"></span></div>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>Real-Time Electricity Data Warehouse &amp; Streaming Pipeline</h3></div>
+          <span class="badge-pill cap">NEM, Australia</span>
+        </div>
+        <p>A production-grade streaming pipeline ingesting national electricity market data into a star-schema warehouse.</p>
+        <ul class="bullets">
+          <li>Ingested 1.98M electricity records from the OpenElectricity API, processing 227 facilities into 2,016 clean 5-minute interval time-series records.</li>
+          <li>Designed an infinite streaming loop with cursor-based fetching, persistent checkpointing, fault-tolerant retry logic and graceful shutdown.</li>
+          <li>Modelled a star-schema warehouse with partitioning/indexing; orchestrated Airflow DAGs with SLA monitoring and an interactive Dash/Folium dashboard.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">MQTT</span><span class="tag">Airflow</span><span class="tag">PostgreSQL</span><span class="tag">Star Schema</span><span class="tag">Pandas</span><span class="tag">Dash</span><span class="tag">Folium</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-top">
+          <div><h3>Scalable Serverless Image Annotation Platform — AWS</h3></div>
+          <span class="badge-pill">Cloud-Native</span>
+        </div>
+        <p>An event-driven, autoscaling image-annotation platform built entirely on AWS managed services.</p>
+        <ul class="bullets">
+          <li>Built S3-triggered Lambda ingestion (EventBridge on ObjectCreated) with a serverless backend on S3, Lambda and RDS MySQL, provisioned via CloudFormation in a secure VPC.</li>
+          <li>Validated autoscaling under traffic spikes with ApacheBench, demonstrating seamless scale-out / scale-in transitions.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">EC2 Auto Scaling</span><span class="tag">ALB</span><span class="tag">S3</span><span class="tag">Lambda</span><span class="tag">EventBridge</span><span class="tag">RDS</span><span class="tag">CloudFormation</span><span class="tag">VPC</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="s-head"><span class="s-num">03</span><span class="s-title">Experience</span><span class="s-line"></span></div>
+    <div class="exp">
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Software Engineer — Data Platforms</span> · <span class="exp-co">Teckonnect</span></div>
+          <span class="exp-date">Nov 2024 – Feb 2026 · Sydney</span>
+        </div>
+        <ul>
+          <li>Contributed to EnliteU, an AI-driven HRMS product, integrating Amazon Bedrock to power intelligent Rewards &amp; Recognition workflows.</li>
+          <li>Built an AWS cloud-native data platform (EC2 Auto Scaling, ALB, RDS MySQL, EventBridge) underpinning scalable backends and event-driven integration.</li>
+          <li>Automated CI/CD with GitHub Actions, cutting deployment/build time by 40%.</li>
+          <li>Designed secure architecture (VPC, IAM, Secrets Manager, ASGs, ALBs) with CloudWatch monitoring; infrastructure as code via CloudFormation.</li>
+        </ul>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-head">
+          <div><span class="exp-role">Associate Software Engineer — Data Automation</span> · <span class="exp-co">Bosch Global Software Technologies</span></div>
+          <span class="exp-date">Oct 2023 – Jul 2024 · Bangalore</span>
+        </div>
+        <ul>
+          <li>Automated ETL pipelines (Oracle ODI with Python/Pandas, Shell) across SAP BW and Hyperion EPM, reducing financial data refresh windows by 50%.</li>
+          <li>Optimised Oracle SQL with sub-partitioning, indexing and window functions for enterprise-scale financial datasets.</li>
+          <li>Enforced schema validation and data integrity across multi-system ERP datasets, improving monthly deployment reliability.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="s-head"><span class="s-num">04</span><span class="s-title">Technical Skills</span><span class="s-line"></span></div>
+    <div class="skills">
+      <div class="skill-card reveal">
+        <h4>Generative AI &amp; Agents</h4>
+        <div class="skill-tags"><span>LangGraph</span><span>LangChain</span><span>ReAct</span><span>Multi-agent orchestration</span><span>Amazon Bedrock</span><span>Groq</span><span>Ollama</span><span>Gemini 2.5 Flash</span><span>NVIDIA NIM</span><span>sentence-transformers</span><span>GLiNER</span><span>GLiREL</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Machine Learning</h4>
+        <div class="skill-tags"><span>CNN</span><span>MLP</span><span>Logistic Regression</span><span>Model evaluation</span><span>Hyperparameter tuning</span><span>L1/L2 regularization</span><span>Dropout</span><span>BatchNorm</span><span>Data augmentation</span><span>PCA</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>RAG &amp; Vector Search</h4>
+        <div class="skill-tags"><span>pgvector</span><span>ChromaDB</span><span>Hybrid chunking (BM25/semantic)</span><span>NER enrichment</span><span>Reranking</span><span>Embeddings</span><span>Knowledge graphs (NetworkX, RDF)</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Data Engineering</h4>
+        <div class="skill-tags"><span>FastAPI (async)</span><span>Pandas</span><span>PySpark</span><span>Airflow</span><span>MQTT</span><span>Real-time streaming</span><span>Star schema</span><span>ETL</span><span>Oracle SQL</span><span>Hive</span><span>MapReduce</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Cloud &amp; MLOps</h4>
+        <div class="skill-tags"><span>AWS (EC2, S3, Lambda, RDS, Bedrock, Glue)</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Redis</span><span>Prometheus</span><span>Grafana</span><span>CloudFormation</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Programming</h4>
+        <div class="skill-tags"><span>Python</span><span>SQL (advanced)</span><span>Java</span><span>C++</span><span>JavaScript</span><span>Shell</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certs">
+  <div class="wrap">
+    <div class="s-head"><span class="s-num">05</span><span class="s-title">Certifications</span><span class="s-line"></span></div>
+    <div class="cert-wrap reveal">
+      <div class="cert-badge">
+        <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate badge" />
+        <br><a href="https://www.credly.com/badges/0c90d621-2098-4bd2-bb0e-e95763c27d52" target="_blank" rel="noopener">Verify on Credly →</a>
+      </div>
+      <div class="cert-list">
+        <h3>Verified credentials</h3>
+        <div class="item"><span class="chk">✓</span> <b>AWS Certified Solutions Architect – Associate</b></div>
+        <div class="item"><span class="chk">✓</span> <b>AWS Certified Cloud Practitioner</b></div>
+        <div class="item"><span class="chk">✓</span> <b>Microsoft Azure Data Engineer Associate</b> (DP-203)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="s-head"><span class="s-num">06</span><span class="s-title">Education</span><span class="s-line"></span></div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="deg">Master of Computer Science (Data Science &amp; AI)</div>
+        <div class="uni">University of Sydney</div>
+        <div class="yr">2024 – Jun 2026 · Completed</div>
+        <p>Capstone: Semantic-Enriched RAG Framework with NER, knowledge graphs and ablation benchmarking. · Sydney, Australia</p>
+      </div>
+      <div class="edu-card reveal">
+        <div class="deg">B.Tech, Computer Science &amp; Engineering</div>
+        <div class="uni">Amrita Vishwa Vidyapeetham</div>
+        <div class="yr">2019 – 2023</div>
+        <p>Published IEEE thesis at ICCNT (CNN biometric system, 94% accuracy). · India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>Let's build something <span class="grad">intelligent</span>.</h2>
+      <p>I've completed my Master's and I'm <strong>open to work and available to start immediately</strong> in AI/ML engineering roles. Let's talk.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="mailto:oviya06balamurugan@gmail.com">✉ Email me</a>
+        <a class="btn btn-g" href="https://linkedin.com/in/oviya-balamurugan" target="_blank" rel="noopener">↗ LinkedIn</a>
+        <a class="btn btn-g" href="https://github.com/Oviyabalamurugan" target="_blank" rel="noopener">↗ GitHub</a>
+        <a class="btn btn-g" href="Oviya_Balamurugan_Resume.pdf" download>⬇ Résumé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Oviya Balamurugan · AI / ML Engineer · Sydney, Australia · Open to work</div>
+</footer>
+
+<script>
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
